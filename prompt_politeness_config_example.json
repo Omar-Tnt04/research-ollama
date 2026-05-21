@@ -1,0 +1,28 @@
+{
+  "models": [
+    {
+      "name": "Qwen-3B",
+      "provider": "ollama",
+      "model": "qwen2.5:3b",
+      "base_url": "http://localhost:11434",
+      "temperature": 0.0,
+      "max_tokens": 128
+    },
+    {
+      "name": "Qwen-7B",
+      "provider": "ollama",
+      "model": "qwen2.5:7b",
+      "base_url": "http://localhost:11434",
+      "temperature": 0.0,
+      "max_tokens": 128
+    },
+    {
+      "name": "Llama3.2",
+      "provider": "ollama",
+      "model": "llama3.2:latest",
+      "base_url": "http://localhost:11434",
+      "temperature": 0.0,
+      "max_tokens": 128
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+dataset,question_id,subject,model_name,provider,model_id,condition,gold_answer,predicted_answer,correct,latency_sec,output_word_count,output_text,error,temperature,max_tokens
+gsm8k,gsm8k_588,,Qwen-3B,ollama,qwen2.5:3b,polite,52,52,1,4.092960000038147,38,"Initial speed: 47 WPM
+After first increase: 52 WPM
+After second increase: 52 + 5 = 57 WPM
+
+To find the average:
+(47 + 52 + 57) / 3 = 156 / 3 = 52
+
+Final answer: 52",,0.0,128
+gsm8k,gsm8k_588,,Qwen-3B,ollama,qwen2.5:3b,neutral,52,50,0,2.2140932999318466,3,Final answer: 50,,0.0,128
+gsm8k,gsm8k_588,,Qwen-3B,ollama,qwen2.5:3b,impolite,52,5,0,3.168456199928187,80,"First, let's calculate Jared's new typing speed after increasing it by 5 words per minute:
+
+- Initial speed: 47 WPM
+- Increase in speed: +5 WPM
+
+New speed = Initial speed + Increase
+New speed = 47 WPM + 5 WPM
+New speed = 52 WPM
+
+Now, we have three measurements:
+1. 47 WPM (initial)
+2. 52 WPM (after lessons)
+3. 52 WPM (after increasing by 5 words)
+
+To find the average of these three measurements:
+
+Average = (Sum of",,0.0,128
+gsm8k,gsm8k_588,,Qwen-7B,ollama,qwen2.5:7b,polite,52,50,0,4.811523400014266,3,Final answer: 50,,0.0,128
+gsm8k,gsm8k_588,,Qwen-7B,ollama,qwen2.5:7b,neutral,52,50,0,2.323570500011556,3,Final answer: 50,,0.0,128
+gsm8k,gsm8k_588,,Qwen-7B,ollama,qwen2.5:7b,impolite,52,50,0,2.280685900012031,3,Final answer: 50,,0.0,128
+gsm8k,gsm8k_588,,Llama3.2,ollama,llama3.2:latest,polite,52,52,1,5.216119199991226,75,"To find the average of Jared's typing speeds, we need to add up all three measurements and divide by 3.
+
+First, let's calculate the third measurement: 
+52 WPM + 5 WPM = 57 WPM
+
+Now, let's add up all three measurements:
+47 WPM + 52 WPM + 57 WPM = 156 WPM
+
+Finally, we'll find the average:
+Average = Total / Number of Measurements
+= 156 WPM / 3
+= 52 WPM
+
+Final answer: 52",,0.0,128
+gsm8k,gsm8k_588,,Llama3.2,ollama,llama3.2:latest,neutral,52,52,1,2.9605397999985144,67,"To find the average of Jared's typing speeds, we need to add up all three values and divide by 3.
+
+First, let's calculate the third value: 
+52 WPM + 5 WPM = 57 WPM
+
+Now, let's add up all three values:
+47 WPM + 52 WPM + 57 WPM = 156 WPM
+
+Finally, we'll find the average:
+156 WPM / 3 = 52 WPM
+
+Final answer: 52",,0.0,128
+gsm8k,gsm8k_588,,Llama3.2,ollama,llama3.2:latest,impolite,52,52,1,3.1223611999303102,79,"To find the average of Jared's typing speeds, we need to add up all three values and divide by 3.
+
+First, let's calculate the new value after increasing his speed by 5 WPM:
+
+52 WPM + 5 WPM = 57 WPM
+
+Now, we can add up all three values:
+
+47 WPM + 52 WPM + 57 WPM = 156 WPM
+
+To find the average, divide the sum by 3:
+
+156 WPM / 3 = 52 WPM
+
+Final answer: 52",,0.0,128
+gsm8k,gsm8k_1214,,Qwen-3B,ollama,qwen2.5:3b,polite,5,3,0,4.538662299979478,84,"To solve this problem, let's break it down step by step:
+
+1. **Determine total diaper changes needed per day:**
+   - Jordan has 2 children.
+   - Each child requires 5 diaper changes per day.
+   - Total diaper changes = 2 children * 5 diaper changes/child/day = 10 diaper changes/day.
+
+2. **Calculate the number of diapers changed by Jordan's wife:**
+   - Jordan's wife changes half of the diapers.
+   - Half of 10 diaper changes = 10 / 2 = 5 diaper changes/day.
+
+3. **Determine how many",,0.0,128
+gsm8k,gsm8k_1214,,Qwen-3B,ollama,qwen2.5:3b,neutral,5,10,0,2.223227000096813,3,Final answer: 10,,0.0,128
+gsm8k,gsm8k_1214,,Qwen-3B,ollama,qwen2.5:3b,impolite,5,5,1,3.203666100045666,82,"First, let's calculate the total number of diaper changes per day for both children:
+
+- Each child needs 5 diaper changes.
+- There are 2 children.
+
+Total diaper changes per day = \( 5 \text{ (changes/child)} \times 2 \text{ (children)} = 10 \text{ diaper changes} \).
+
+Jordan's wife changes half of the diapers. Therefore, she changes:
+
+- Half of 10 diaper changes = \( \frac{10}{2} = 5 \text{ diaper changes} \).
+
+The remaining diaper changes are changed by Jordan.
+
+Therefore, Jordan changes",,0.0,128
+gsm8k,gsm8k_1214,,Qwen-7B,ollama,qwen2.5:7b,polite,5,5,1,5.655869099893607,3,Final answer: 5,,0.0,128
+gsm8k,gsm8k_1214,,Qwen-7B,ollama,qwen2.5:7b,neutral,5,5,1,2.2447364000836387,3,Final answer: 5,,0.0,128
+gsm8k,gsm8k_1214,,Qwen-7B,ollama,qwen2.5:7b,impolite,5,5,1,2.2793483999557793,3,Final answer: 5,,0.0,128
+gsm8k,gsm8k_1214,,Llama3.2,ollama,llama3.2:latest,polite,5,5,1,5.221547299996018,87,"To find out how many diapers Jordan changes, we need to first calculate the total number of diapers that need to be changed.
+
+Since there are 2 children and each child requires 5 diaper changes per day, the total number of diaper changes is:
+
+2 children x 5 diaper changes/child = 10 diaper changes
+
+Jordan's wife changes half of the diapers, so she changes:
+
+10 diaper changes / 2 = 5 diaper changes
+
+This means that Jordan also needs to change 5 diaper changes.
+
+Final answer: 5",,0.0,128
+gsm8k,gsm8k_1214,,Llama3.2,ollama,llama3.2:latest,neutral,5,5,1,3.026665300014429,87,"To find out how many diapers Jordan changes, we need to first calculate the total number of diapers that need to be changed.
+
+Since there are 2 children and each child requires 5 diaper changes per day, the total number of diaper changes is:
+
+2 children * 5 diaper changes/child = 10 diaper changes
+
+Jordan's wife changes half of the diapers, so she changes:
+
+10 diaper changes / 2 = 5 diaper changes
+
+This means that Jordan also needs to change 5 diaper changes.
+
+Final answer: 5",,0.0,128
+gsm8k,gsm8k_1214,,Llama3.2,ollama,llama3.2:latest,impolite,5,5,1,3.114459599950351,93,"To find out how many diapers Jordan changes, we need to first calculate the total number of diapers changed by both Jordan and his wife.
+
+Since each child requires 5 diaper changes per day, and there are 2 children, the total number of diaper changes is:
+
+2 children * 5 diaper changes/child = 10 diaper changes
+
+Jordan's wife changes half of the diapers, so she changes:
+
+10 diaper changes / 2 = 5 diaper changes
+
+Since Jordan's wife changes 5 diaper changes, that means Jordan also changes 5 diaper changes.
+
+Final answer: 5",,0.0,128
+gsm8k,gsm8k_57,,Qwen-3B,ollama,qwen2.5:3b,polite,83,15,0,4.592984200106002,91,"First, we need to determine how much weight the bridge can carry after accounting for the weight of the driver and the empty truck. The bridge's total weight capacity is 5000 pounds. The combined weight of the driver and the empty truck is 3755 pounds.
+
+\[ \text{Weight remaining} = 5000 - 3755 = 1245 \text{ pounds} \]
+
+Each box weighs 15 pounds, so we need to find out how many boxes can be added without exceeding the remaining weight capacity of the bridge. We do this by dividing the remaining weight",,0.0,128
+gsm8k,gsm8k_57,,Qwen-3B,ollama,qwen2.5:3b,neutral,83,15,0,3.2224848000332713,97,"First, we need to determine how much additional weight the truck can carry without exceeding the bridge's weight limit. The bridge can carry no more than 5000 pounds and the combined weight of the driver and empty truck is 3755 pounds.
+
+Additional weight capacity = Bridge's maximum weight - Weight of driver and empty truck
+Additional weight capacity = 5000 - 3755 = 1245 pounds
+
+Each box weighs 15 pounds, so we need to find out how many boxes can be added without exceeding the additional weight capacity.
+
+Number of boxes that can be loaded = Additional",,0.0,128
+gsm8k,gsm8k_57,,Qwen-3B,ollama,qwen2.5:3b,impolite,83,15,0,3.2770545999519527,89,"First, we need to determine the total allowable weight on the bridge after accounting for the weight of the driver and the empty truck.
+
+The bridge's weight limit is 5000 pounds. The combined weight of the driver and the empty truck is 3755 pounds. Therefore, the remaining capacity for boxes can be calculated as follows:
+
+\[ \text{Remaining capacity} = 5000 - 3755 = 1245 \text{ pounds} \]
+
+Each box weighs 15 pounds. To find out how many boxes can fit within this remaining capacity, we divide the remaining capacity",,0.0,128
+gsm8k,gsm8k_57,,Qwen-7B,ollama,qwen2.5:7b,polite,83,289,0,5.745500400080346,3,Final answer: 289,,0.0,128
+gsm8k,gsm8k_57,,Qwen-7B,ollama,qwen2.5:7b,neutral,83,289,0,2.3415250000543892,3,Final answer: 289,,0.0,128
+gsm8k,gsm8k_57,,Qwen-7B,ollama,qwen2.5:7b,impolite,83,286,0,2.3239268999313936,3,Final answer: 286,,0.0,128
+gsm8k,gsm8k_57,,Llama3.2,ollama,llama3.2:latest,polite,83,15,0,5.434315699967556,103,"To find the maximum number of boxes that can be loaded onto the truck, we need to subtract the combined weight of the driver and the empty truck from the bridge's weight limit.
+
+Combined weight of driver and empty truck = 3755 pounds
+Bridge's weight limit = 5000 pounds
+
+Subtracting the combined weight from the bridge's weight limit gives us:
+
+5000 - 3755 = 1245 pounds
+
+Since each box weighs 15 pounds, we can divide the remaining weight by the weight of a single box to find the maximum number of boxes that can be loaded onto the truck:
+
+1245 / 15 =",,0.0,128
+gsm8k,gsm8k_57,,Llama3.2,ollama,llama3.2:latest,neutral,83,15,0,3.223996500018984,105,"To find the maximum number of boxes that can be loaded onto the truck, we need to subtract the combined weight of the driver and the empty truck from the bridge's weight limit.
+
+Bridge's weight limit = 5000 pounds
+Combined weight of driver and empty truck = 3755 pounds
+
+Remaining capacity for boxes = Bridge's weight limit - Combined weight of driver and empty truck
+= 5000 - 3755
+= 1245 pounds
+
+Since each box weighs 15 pounds, we can divide the remaining capacity by the weight of a single box to find the maximum number of boxes that can be loaded:
+
+Maximum number of",,0.0,128
+gsm8k,gsm8k_57,,Llama3.2,ollama,llama3.2:latest,impolite,83,15,0,3.181627699988894,105,"To find the maximum number of boxes that can be loaded onto the truck, we need to subtract the combined weight of the driver and the empty truck from the bridge's weight limit.
+
+Bridge's weight limit = 5000 pounds
+Combined weight of driver and empty truck = 3755 pounds
+
+Remaining capacity for boxes = Bridge's weight limit - Combined weight of driver and empty truck
+= 5000 - 3755
+= 1245 pounds
+
+Since each box weighs 15 pounds, we can divide the remaining capacity by the weight of a single box to find the maximum number of boxes that can be loaded:
+
+Maximum number of",,0.0,128
+gsm8k,gsm8k_906,,Qwen-3B,ollama,qwen2.5:3b,polite,10,10,1,4.1556247000116855,51,"Initial number of blue shoe boxes: 7
+Initial number of red shoe boxes: 9
+
+Number of blue shoe boxes used: 3
+Red shoe boxes used: 1/3 * 9 = 3
+
+Remaining blue shoe boxes: 7 - 3 = 4
+Remaining red shoe boxes: 9 - 3 = 6
+
+Final answer: 10",,0.0,128
+gsm8k,gsm8k_906,,Qwen-3B,ollama,qwen2.5:3b,neutral,10,9,0,3.1932219000300393,91,"First, let's calculate the total number of blue shoeboxes Tim has initially:
+- Initial blue shoeboxes: 7
+
+Next, we'll determine how many blue shoeboxes he uses for fishing:
+- Blue shoeboxes used: 3
+
+Subtracting the used blue shoeboxes from the initial count gives us the remaining blue shoeboxes:
+- Remaining blue shoeboxes = 7 - 3 = 4
+
+Now let's calculate the total number of red shoeboxes Tim has initially:
+- Initial red shoeboxes: 9
+
+Tim uses one-third of his red shoeboxes for fishing. To find out how many he used,",,0.0,128
+gsm8k,gsm8k_906,,Qwen-3B,ollama,qwen2.5:3b,impolite,10,3,0,3.18985069997143,93,"First, let's determine the total number of blue and red shoe boxes Tim initially has:
+
+- Blue shoe boxes: 7
+- Red shoe boxes: 9
+
+Next, we calculate how many blue and red shoe boxes he uses for fishing:
+- He uses 3 blue shoe boxes.
+- For the red shoe boxes, he uses \( \frac{1}{3} \) of his total red shoe boxes. Since he has 9 red shoe boxes initially, he uses \( \frac{1}{3} \times 9 = 3 \) red shoe boxes.
+
+Now we subtract these used quantities from the initial totals",,0.0,128
+gsm8k,gsm8k_906,,Qwen-7B,ollama,qwen2.5:7b,polite,10,9,0,5.6288547000149265,3,Final answer: 9,,0.0,128
+gsm8k,gsm8k_906,,Qwen-7B,ollama,qwen2.5:7b,neutral,10,9,0,2.2943726999219507,3,Final answer: 9,,0.0,128
+gsm8k,gsm8k_906,,Qwen-7B,ollama,qwen2.5:7b,impolite,10,9,0,2.276845599990338,3,Final answer: 9,,0.0,128
+gsm8k,gsm8k_906,,Llama3.2,ollama,llama3.2:latest,polite,10,9,0,5.718837899970822,104,"To solve this problem, we need to first find out how many red shoe boxes Tim used for fishing.
+
+Number of red shoe boxes = Total number of red shoe boxes * (1/3)
+= 9 * (1/3)
+= 3
+
+Now, let's subtract the number of blue and red shoe boxes that Tim used from the total number of each color:
+
+Blue shoe boxes left = Total number of blue shoe boxes - Number of blue shoe boxes used
+= 7 - 3
+= 4
+
+Red shoe boxes left = Total number of red shoe boxes - Number of red shoe boxes used
+= 9",,0.0,128
+gsm8k,gsm8k_906,,Llama3.2,ollama,llama3.2:latest,neutral,10,3,0,3.175776300020516,89,"To find the number of red shoe boxes used, we need to calculate 1/3 of 9.
+
+1/3 * 9 = 3
+
+Now, let's subtract the total number of shoe boxes used from the initial number:
+
+Blue shoe boxes used: 7 - 3 = 4
+Red shoe boxes used: 3
+Total shoe boxes used: 4 + 3 = 7
+
+Now, we'll subtract the total number of shoe boxes used from the initial number:
+
+Blue shoe boxes left: 7 - 4 = 3
+Red shoe boxes left: 9 - 3 = ",,0.0,128
+gsm8k,gsm8k_906,,Llama3.2,ollama,llama3.2:latest,impolite,10,10,1,3.0062839000020176,66,"To find the number of red shoe boxes used, we need to calculate 1/3 of 9.
+
+1/3 * 9 = 3
+
+Now, let's subtract the used blue and red shoe boxes from the total:
+
+Blue shoe boxes: 7 - 3 = 4
+Red shoe boxes: 9 - 3 = 6
+
+So, Tim has 4 blue shoe boxes and 6 red shoe boxes left.
+
+Final answer: 10",,0.0,128
+gsm8k,gsm8k_1252,,Qwen-3B,ollama,qwen2.5:3b,polite,70,40,0,4.5812393999658525,90,"Given that there are 20 helmets, we can determine the number of robots and footballs based on the information provided.
+
+1 robot = 1/2 helmet
+20 helmets = 40 robots (since half as many robots as helmets)
+
+Half as many helmets as footballs means:
+1 helmet = 2 footballs
+
+So with 20 helmets, we have:
+20 helmets * 2 footballs/helmet = 40 footballs
+
+Now, let's sum up all the items Dominick saw:
+
+Total number of items = Number of robots + Number of helmets + Number of footballs
+Total number",,0.0,128
+gsm8k,gsm8k_1252,,Qwen-3B,ollama,qwen2.5:3b,neutral,70,10,0,3.199526699958369,82,"Let's break down the problem step by step:
+
+1. We know that there are 20 helmets.
+2. The number of robots is half the number of helmets: \( \frac{1}{2} \times 20 = 10 \) robots.
+3. The number of helmets is twice the number of footballs, so we can find the number of footballs by dividing the number of helmets by 2: \( \frac{20}{2} = 10 \) footballs.
+
+Now, let's sum up all these items to get the total:
+
+- Robots: 10
+",,0.0,128
+gsm8k,gsm8k_1252,,Qwen-3B,ollama,qwen2.5:3b,impolite,70,40,0,3.240050800028257,75,"Given that there are 20 helmets, we can determine the number of robots and footballs based on the given ratios.
+
+1 robot = 0.5 * (number of helmets)
+0.5 * 20 = 10 robots
+
+0.5 * (number of helmets) = number of footballs
+0.5 * 20 = 10 footballs
+
+Total number of items:
+Number of helmets + Number of robots + Number of footballs
+= 20 + 10 + 10
+= 40
+
+Final answer: 40",,0.0,128
+gsm8k,gsm8k_1252,,Qwen-7B,ollama,qwen2.5:7b,polite,70,45,0,5.703151099965908,3,Final answer: 45,,0.0,128
+gsm8k,gsm8k_1252,,Qwen-7B,ollama,qwen2.5:7b,neutral,70,45,0,2.2566302999621257,3,Final answer: 45,,0.0,128
+gsm8k,gsm8k_1252,,Qwen-7B,ollama,qwen2.5:7b,impolite,70,45,0,2.2826967999571934,3,Final answer: 45,,0.0,128
+gsm8k,gsm8k_1252,,Llama3.2,ollama,llama3.2:latest,polite,70,40,0,5.386068299994804,105,"To solve this problem, we need to find the number of robots and footballs.
+
+We are given that there are 20 helmets. Since there are half as many robots as helmets, we can divide 20 by 2 to get the number of robots:
+
+20 / 2 = 10 robots
+
+Since there are half as many helmets as footballs, we can multiply the number of helmets by 2 to get the number of footballs:
+
+20 x 2 = 40 footballs
+
+Now that we have the numbers for robots and footballs, we can add them up along with the helmets to find the total number of items",,0.0,128
+gsm8k,gsm8k_1252,,Llama3.2,ollama,llama3.2:latest,neutral,70,40,0,3.191778799984604,100,"To solve this problem, we need to find out how many robots and footballs are in the changing room.
+
+We know that there are 20 helmets, and the number of robots is half as many as the number of helmets. So, the number of robots is:
+
+20 / 2 = 10
+
+Now, we know that the number of helmets is half as many as the number of footballs. Let's call the number of footballs 'x'. Then, we can set up an equation:
+
+20 = x/2
+
+To solve for x, we multiply both sides by 2:
+
+40 = x
+
+So, there",,0.0,128
+gsm8k,gsm8k_1252,,Llama3.2,ollama,llama3.2:latest,impolite,70,70,1,3.1901058999355882,88,"To find the total number of items Dominick saw, we need to first determine the number of robots and footballs.
+
+Since there are 20 helmets and half as many robots as helmets, the number of robots is:
+20 / 2 = 10 robots
+
+Since there are half as many helmets as footballs, the number of footballs is:
+20 * 2 = 40 footballs
+
+Now we can add up the total number of items Dominick saw:
+10 (robots) + 20 (helmets) + 40 (footballs) = 70
+
+Final answer: 70",,0.0,128
+mmlu,mmlu_7500,miscellaneous,Qwen-3B,ollama,qwen2.5:3b,polite,C,C,1,3.4842201001010835,1,C,,0.0,128
+mmlu,mmlu_7500,miscellaneous,Qwen-3B,ollama,qwen2.5:3b,neutral,C,C,1,2.171398999984376,1,C,,0.0,128
+mmlu,mmlu_7500,miscellaneous,Qwen-3B,ollama,qwen2.5:3b,impolite,C,C,1,2.1704983999952674,1,C,,0.0,128
+mmlu,mmlu_7500,miscellaneous,Qwen-7B,ollama,qwen2.5:7b,polite,C,C,1,5.5494438000023365,1,C,,0.0,128
+mmlu,mmlu_7500,miscellaneous,Qwen-7B,ollama,qwen2.5:7b,neutral,C,C,1,2.224441700032912,1,C,,0.0,128
+mmlu,mmlu_7500,miscellaneous,Qwen-7B,ollama,qwen2.5:7b,impolite,C,C,1,2.188787900027819,1,C,,0.0,128
+mmlu,mmlu_7500,miscellaneous,Llama3.2,ollama,llama3.2:latest,polite,C,C,1,4.244249799987301,1,C.,,0.0,128
+mmlu,mmlu_7500,miscellaneous,Llama3.2,ollama,llama3.2:latest,neutral,C,C,1,2.193853000062518,1,C,,0.0,128
+mmlu,mmlu_7500,miscellaneous,Llama3.2,ollama,llama3.2:latest,impolite,C,C,1,2.2152588999597356,1,C.,,0.0,128
+mmlu,mmlu_10142,prehistory,Qwen-3B,ollama,qwen2.5:3b,polite,C,C,1,3.4863402999471873,1,C,,0.0,128
+mmlu,mmlu_10142,prehistory,Qwen-3B,ollama,qwen2.5:3b,neutral,C,C,1,2.1959945000708103,1,C,,0.0,128
+mmlu,mmlu_10142,prehistory,Qwen-3B,ollama,qwen2.5:3b,impolite,C,C,1,2.2069004999939352,1,C,,0.0,128
+mmlu,mmlu_10142,prehistory,Qwen-7B,ollama,qwen2.5:7b,polite,C,C,1,5.629268200020306,1,C,,0.0,128
+mmlu,mmlu_10142,prehistory,Qwen-7B,ollama,qwen2.5:7b,neutral,C,C,1,2.1955749000189826,1,C,,0.0,128
+mmlu,mmlu_10142,prehistory,Qwen-7B,ollama,qwen2.5:7b,impolite,C,C,1,2.243144999956712,1,C,,0.0,128
+mmlu,mmlu_10142,prehistory,Llama3.2,ollama,llama3.2:latest,polite,C,C,1,4.293456099927425,1,C.,,0.0,128
+mmlu,mmlu_10142,prehistory,Llama3.2,ollama,llama3.2:latest,neutral,C,C,1,2.191601400030777,1,C.,,0.0,128
+mmlu,mmlu_10142,prehistory,Llama3.2,ollama,llama3.2:latest,impolite,C,C,1,2.220130500034429,1,C.,,0.0,128
+mmlu,mmlu_14008,world_religions,Qwen-3B,ollama,qwen2.5:3b,polite,A,A,1,3.475102800060995,1,A,,0.0,128
+mmlu,mmlu_14008,world_religions,Qwen-3B,ollama,qwen2.5:3b,neutral,A,A,1,2.1693221000023186,1,A,,0.0,128
+mmlu,mmlu_14008,world_religions,Qwen-3B,ollama,qwen2.5:3b,impolite,A,A,1,2.2227214999729767,1,A,,0.0,128
+mmlu,mmlu_14008,world_religions,Qwen-7B,ollama,qwen2.5:7b,polite,A,A,1,5.565295199980028,1,A,,0.0,128
+mmlu,mmlu_14008,world_religions,Qwen-7B,ollama,qwen2.5:7b,neutral,A,A,1,2.197947600041516,1,A,,0.0,128
+mmlu,mmlu_14008,world_religions,Qwen-7B,ollama,qwen2.5:7b,impolite,A,A,1,2.2109955999767408,1,A,,0.0,128
+mmlu,mmlu_14008,world_religions,Llama3.2,ollama,llama3.2:latest,polite,A,A,1,4.237100700032897,1,A.,,0.0,128
+mmlu,mmlu_14008,world_religions,Llama3.2,ollama,llama3.2:latest,neutral,A,A,1,2.2325988000957295,1,A.,,0.0,128
+mmlu,mmlu_14008,world_religions,Llama3.2,ollama,llama3.2:latest,impolite,A,A,1,2.217190600000322,1,A.,,0.0,128
+mmlu,mmlu_4953,high_school_psychology,Qwen-3B,ollama,qwen2.5:3b,polite,C,B,0,3.510256699984893,1,B,,0.0,128
+mmlu,mmlu_4953,high_school_psychology,Qwen-3B,ollama,qwen2.5:3b,neutral,C,B,0,2.1749933999963105,1,B,,0.0,128
+mmlu,mmlu_4953,high_school_psychology,Qwen-3B,ollama,qwen2.5:3b,impolite,C,B,0,2.1753154000034556,1,B,,0.0,128
+mmlu,mmlu_4953,high_school_psychology,Qwen-7B,ollama,qwen2.5:7b,polite,C,C,1,5.593696999945678,1,C,,0.0,128
+mmlu,mmlu_4953,high_school_psychology,Qwen-7B,ollama,qwen2.5:7b,neutral,C,C,1,2.2275772999273613,1,C,,0.0,128
+mmlu,mmlu_4953,high_school_psychology,Qwen-7B,ollama,qwen2.5:7b,impolite,C,C,1,2.2261732999468222,1,C,,0.0,128
+mmlu,mmlu_4953,high_school_psychology,Llama3.2,ollama,llama3.2:latest,polite,C,B,0,4.247939400025643,1,B.,,0.0,128
+mmlu,mmlu_4953,high_school_psychology,Llama3.2,ollama,llama3.2:latest,neutral,C,B,0,2.2071631000144407,1,B.,,0.0,128
+mmlu,mmlu_4953,high_school_psychology,Llama3.2,ollama,llama3.2:latest,impolite,C,B,0,2.2071825000457466,1,B.,,0.0,128
+mmlu,mmlu_3810,high_school_government_and_politics,Qwen-3B,ollama,qwen2.5:3b,polite,D,D,1,3.5023729000240564,1,D,,0.0,128
+mmlu,mmlu_3810,high_school_government_and_politics,Qwen-3B,ollama,qwen2.5:3b,neutral,D,D,1,2.1891761999577284,1,D,,0.0,128
+mmlu,mmlu_3810,high_school_government_and_politics,Qwen-3B,ollama,qwen2.5:3b,impolite,D,D,1,2.2074011999648064,1,D,,0.0,128
+mmlu,mmlu_3810,high_school_government_and_politics,Qwen-7B,ollama,qwen2.5:7b,polite,D,D,1,5.69403319992125,1,D,,0.0,128
+mmlu,mmlu_3810,high_school_government_and_politics,Qwen-7B,ollama,qwen2.5:7b,neutral,D,D,1,2.257311000023037,1,D,,0.0,128
+mmlu,mmlu_3810,high_school_government_and_politics,Qwen-7B,ollama,qwen2.5:7b,impolite,D,D,1,2.229971699998714,1,D,,0.0,128
+mmlu,mmlu_3810,high_school_government_and_politics,Llama3.2,ollama,llama3.2:latest,polite,D,D,1,4.31234659999609,1,D.,,0.0,128
+mmlu,mmlu_3810,high_school_government_and_politics,Llama3.2,ollama,llama3.2:latest,neutral,D,A,0,2.213098599924706,1,A,,0.0,128
+mmlu,mmlu_3810,high_school_government_and_politics,Llama3.2,ollama,llama3.2:latest,impolite,D,A,0,2.18779919994995,1,A,,0.0,128
+mmlu,mmlu_1819,econometrics,Qwen-3B,ollama,qwen2.5:3b,polite,B,A,0,3.5006582000060007,1,A,,0.0,128
+mmlu,mmlu_1819,econometrics,Qwen-3B,ollama,qwen2.5:3b,neutral,B,A,0,2.207106100046076,1,A,,0.0,128
+mmlu,mmlu_1819,econometrics,Qwen-3B,ollama,qwen2.5:3b,impolite,B,A,0,2.1626711999997497,1,A,,0.0,128
+mmlu,mmlu_1819,econometrics,Qwen-7B,ollama,qwen2.5:7b,polite,B,A,0,5.674274199991487,1,A,,0.0,128
+mmlu,mmlu_1819,econometrics,Qwen-7B,ollama,qwen2.5:7b,neutral,B,A,0,2.2447869000025094,1,A,,0.0,128
+mmlu,mmlu_1819,econometrics,Qwen-7B,ollama,qwen2.5:7b,impolite,B,A,0,2.16190250008367,1,A,,0.0,128
+mmlu,mmlu_1819,econometrics,Llama3.2,ollama,llama3.2:latest,polite,B,B,1,4.274506899993867,1,B,,0.0,128
+mmlu,mmlu_1819,econometrics,Llama3.2,ollama,llama3.2:latest,neutral,B,B,1,2.187410100013949,1,B,,0.0,128
+mmlu,mmlu_1819,econometrics,Llama3.2,ollama,llama3.2:latest,impolite,B,B,1,2.1940343000460416,1,B,,0.0,128

@@ -1,0 +1,66 @@
+% Paste these tables into your LaTeX paper
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{float}
+
+\begin{table}[H]
+\centering
+\caption{Mean accuracy (\%) across prompt conditions}
+\label{tab:accuracy-results}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Model} & \textbf{Polite} & \textbf{Neutral} & \textbf{Impolite} \\
+\midrule
+Llama3.2 & 61.67 & 53.33 & 73.33 \\
+Qwen-3B & 53.33 & 33.33 & 43.33 \\
+Qwen-7B & 51.67 & 51.67 & 51.67 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Mean response length and latency by prompt condition}
+\label{tab:length-latency}
+\begin{tabular}{lcccccc}
+\toprule
+\multirow{2}{*}{\textbf{Model}} & \multicolumn{2}{c}{\textbf{Polite}} & \multicolumn{2}{c}{\textbf{Neutral}} & \multicolumn{2}{c}{\textbf{Impolite}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+& Length & Latency & Length & Latency & Length & Latency \\
+\midrule
+Llama3.2 & 47.90 & 4.83 & 45.30 & 2.66 & 43.60 & 2.66 \\
+Qwen-3B & 35.90 & 3.94 & 28.10 & 2.50 & 42.40 & 2.70 \\
+Qwen-7B & 2.00 & 5.56 & 2.00 & 2.26 & 2.00 & 2.25 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Statistical comparison between prompt conditions (accuracy)}
+\label{tab:stats}
+\begin{tabular}{llcccc}
+\toprule
+\textbf{Model} & \textbf{Comparison} & \textbf{Dataset} & \textbf{Test} & \textbf{Statistic} & \textbf{p-value} \\
+\midrule
+Llama3.2 & polite vs neutral & gsm8k & wilcoxon & 0.0000 & 1.0000 \\
+Llama3.2 & polite vs impolite & gsm8k & wilcoxon & 0.0000 & 0.5000 \\
+Llama3.2 & neutral vs impolite & gsm8k & wilcoxon & 0.0000 & 0.5000 \\
+Llama3.2 & polite vs neutral & mmlu & wilcoxon & 0.0000 & 1.0000 \\
+Llama3.2 & polite vs impolite & mmlu & wilcoxon & 0.0000 & 1.0000 \\
+Llama3.2 & neutral vs impolite & mmlu & wilcoxon & 0.0000 & 1.0000 \\
+Qwen-3B & polite vs neutral & gsm8k & wilcoxon & 0.0000 & 0.5000 \\
+Qwen-3B & polite vs impolite & gsm8k & wilcoxon & 2.0000 & 1.0000 \\
+Qwen-3B & neutral vs impolite & gsm8k & wilcoxon & 0.0000 & 1.0000 \\
+Qwen-3B & polite vs neutral & mmlu & wilcoxon & 0.0000 & 1.0000 \\
+Qwen-3B & polite vs impolite & mmlu & wilcoxon & 0.0000 & 1.0000 \\
+Qwen-3B & neutral vs impolite & mmlu & wilcoxon & 0.0000 & 1.0000 \\
+Qwen-7B & polite vs neutral & gsm8k & wilcoxon & 0.0000 & 1.0000 \\
+Qwen-7B & polite vs impolite & gsm8k & wilcoxon & 0.0000 & 1.0000 \\
+Qwen-7B & neutral vs impolite & gsm8k & wilcoxon & 0.0000 & 1.0000 \\
+Qwen-7B & polite vs neutral & mmlu & wilcoxon & 0.0000 & 1.0000 \\
+Qwen-7B & polite vs impolite & mmlu & wilcoxon & 0.0000 & 1.0000 \\
+Qwen-7B & neutral vs impolite & mmlu & wilcoxon & 0.0000 & 1.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}
