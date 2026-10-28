@@ -1,37 +1,48 @@
-# Prompt Politeness Evaluation with Ollama
+# Does prompt politeness change LLM answers?
 
-This repository contains a reproducible experiment that measures how prompt politeness affects responses from local large language models served through Ollama.
+A small, reproducible experiment that measures whether the **tone of a prompt** (polite, neutral, impolite) changes how local language models answer: their **accuracy**, **latency**, and **output length**.
 
-The experiment compares model behavior across prompt conditions and reports response length, latency, accuracy, and statistical significance tests.
+Models run locally through [Ollama](https://ollama.com). Questions come from two standard benchmarks: **GSM8K** (math word problems) and **MMLU** (multiple-choice knowledge). Each question is asked in all three tones, so conditions are compared on the same items with a paired test.
+
+## Setup at a glance
+
+| | |
+|---|---|
+| Models | Llama 3.2, Qwen 2.5 3B, Qwen 2.5 7B (via Ollama) |
+| Benchmarks | GSM8K, MMLU |
+| Conditions | polite · neutral · impolite (same question, different tone) |
+| Metrics | accuracy, latency (s), output word count |
+| Statistics | Wilcoxon signed-rank test for each pair of conditions |
+| Decoding | temperature 0, max 128 tokens |
+
+## Pilot results
+
+The results in [`prompt_politeness_results_99/`](prompt_politeness_results_99) are a **pilot run with a small sample: 5 GSM8K and 6 MMLU questions per model and condition.** At that size, accuracy differences are not statistically significant, so they should not be read as an effect of tone.
+
+What the pilot does show:
+
+- **Latency:** polite prompts were slower for every model, which is consistent with longer prompts taking longer to process. For Llama 3.2 on MMLU, the paired test gives p ≈ 0.03 for polite vs. neutral and polite vs. impolite.
+- **Accuracy:** no consistent direction across models. The sample is far too small to conclude anything.
+
+The script defaults to 25 questions per benchmark; a larger run is the next step.
 
 ## Repository contents
 
 ```text
 .
-├── prompt_politeness_config_example.json   # Experiment configuration
-├── run_prompt_politeness.py                # Main experiment runner
-├── raw_results.csv                         # Raw model responses and measurements
-├── summary_by_model_condition.csv          # Aggregated metrics by model and prompt condition
-├── significance_tests.csv                  # Statistical comparison results
-└── latex_results_tables.tex                # LaTeX tables generated from the results
+├── run_prompt_politeness_experiment.py     # Experiment runner
+├── prompt_politeness_config_example.json   # Models and generation settings
+├── requirements.txt                        # Python dependencies
+└── prompt_politeness_results_99/           # Pilot run outputs
+    ├── raw_results.csv                     # One row per model × question × tone
+    ├── summary_by_model_condition.csv      # Accuracy, latency, length per condition
+    ├── significance_tests.csv              # Wilcoxon tests between tones
+    └── latex_results_tables.tex            # Tables ready to paste into a LaTeX report
 ```
 
-Some filenames may vary slightly depending on the export settings, but the workflow remains the same.
+## Reproducing the experiment
 
-## Requirements
-
-- Python 3.10 or later
-- Ollama installed locally
-- At least one Ollama model pulled and available
-- The Python packages listed below
-
-Install the required Python packages:
-
-```bash
-pip install pandas numpy scipy requests
-```
-
-Install Ollama, then pull the models used in the experiment:
+**1. Install Ollama and pull the models**
 
 ```bash
 ollama pull llama3.2
@@ -39,118 +50,46 @@ ollama pull qwen2.5:3b
 ollama pull qwen2.5:7b
 ```
 
-Check that Ollama is available:
+**2. Install the Python dependencies** (Python 3.10+)
 
 ```bash
-ollama list
-```
-
-## Setup
-
-Clone the repository:
-
-```bash
-git clone https://github.com/Omar-Tnt04/research-ollama.git
-cd research-ollama
-```
-
-Create and activate a virtual environment.
-
-On Windows PowerShell:
-
-```powershell
 python -m venv .venv
-.venv\Scripts\Activate.ps1
+source .venv/bin/activate        # Windows: .venv\Scripts\Activate.ps1
+pip install -r requirements.txt
 ```
 
-On macOS or Linux:
+GSM8K and MMLU are downloaded automatically from Hugging Face on the first run.
+
+**3. Run**
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
+python run_prompt_politeness_experiment.py \
+  --config prompt_politeness_config_example.json \
+  --gsm8k 25 --mmlu 25 --seed 42 \
+  --out prompt_politeness_results
 ```
 
-Install dependencies:
+| Argument | Default | Meaning |
+|---|---|---|
+| `--config` | *(required)* | JSON file listing the models |
+| `--gsm8k` | 25 | Number of GSM8K questions |
+| `--mmlu` | 25 | Number of MMLU questions |
+| `--seed` | 42 | Random seed for question sampling |
+| `--out` | `prompt_politeness_results` | Output folder |
 
-```bash
-pip install pandas numpy scipy requests
-```
+Model names in the config must match `ollama list`.
 
-## Configuration
+## How answers are scored
 
-The experiment is controlled by:
+- **GSM8K:** the final number is extracted from the answer and compared with the reference.
+- **MMLU:** the model is asked to answer with a single letter (A–D), which is compared with the key.
 
-```text
-prompt_politeness_config_example.json
-```
+## Limitations
 
-This file defines the models, prompt conditions, test questions, and evaluation settings.
-
-Before running the experiment, make sure the model names in the configuration file match the models installed in Ollama:
-
-```bash
-ollama list
-```
-
-## Reproducing the results
-
-Run the experiment from the repository root:
-
-```bash
-python run_prompt_politeness.py
-```
-
-If the script supports an explicit configuration argument, use:
-
-```bash
-python run_prompt_politeness.py --config prompt_politeness_config_example.json
-```
-
-The run produces the result files used in the analysis:
-
-```text
-raw_results.csv
-summary_by_model_condition.csv
-significance_tests.csv
-latex_results_tables.tex
-```
-
-## Output files
-
-### `raw_results.csv`
-
-Contains the raw experiment records, including the model, prompt condition, response, response length, latency, and correctness score.
-
-### `summary_by_model_condition.csv`
-
-Contains aggregated results by model and prompt condition, including mean response length, mean latency, and accuracy.
-
-### `significance_tests.csv`
-
-Contains statistical comparisons between prompt conditions.
-
-### `latex_results_tables.tex`
-
-Contains LaTeX tables generated from the experiment results for use in reports or papers.
-
-## Reproducibility notes
-
-Results may vary slightly between runs because local LLM generation is not always perfectly deterministic. Hardware, Ollama version, model version, and generation parameters can affect latency and output quality.
-
-For the most consistent reproduction:
-
-1. Use the same Ollama model versions.
-2. Keep the same configuration file.
-3. Run the experiment on the same machine when comparing latency.
-4. Avoid running other heavy processes during benchmarking.
-
-## Project goal
-
-The goal of this experiment is to test whether polite prompt phrasing changes measurable response characteristics in local instruction-tuned language models.
-
-The repository keeps the workflow transparent by including the configuration, runner script, raw outputs, statistical summaries, and LaTeX-ready reporting tables.
+- Pilot sample sizes are small; treat the included results as a test of the pipeline, not a finding.
+- Latency depends on hardware and the Ollama version, so compare latency only within one machine.
+- Even at temperature 0, local generation is not always perfectly deterministic.
 
 ## Author
 
-Omar Tentouch  
-GitHub: [Omar-Tnt04](https://github.com/Omar-Tnt04)
+Omar Tentouch · [GitHub](https://github.com/Omar-Tnt04) · [LinkedIn](https://www.linkedin.com/in/omar-tentouch)
